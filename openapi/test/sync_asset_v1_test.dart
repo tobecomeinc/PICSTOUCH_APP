@@ -1,0 +1,102 @@
+//
+// AUTO-GENERATED FILE, DO NOT MODIFY!
+//
+// @dart=2.18
+
+// ignore_for_file: unused_element, unused_import
+// ignore_for_file: always_put_required_named_parameters_first
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: lines_longer_than_80_chars
+
+import 'package:openapi/api.dart';
+import 'package:test/test.dart';
+
+// tests for SyncAssetV1
+void main() {
+  // final instance = SyncAssetV1();
+
+  group('test SyncAssetV1', () {
+    // String checksum
+    test('to test the property `checksum`', () async {
+      // TODO
+    });
+
+    // DateTime deletedAt
+    test('to test the property `deletedAt`', () async {
+      // TODO
+    });
+
+    // String duration
+    test('to test the property `duration`', () async {
+      // TODO
+    });
+
+    // DateTime fileCreatedAt
+    test('to test the property `fileCreatedAt`', () async {
+      // TODO
+    });
+
+    // DateTime fileModifiedAt
+    test('to test the property `fileModifiedAt`', () async {
+      // TODO
+    });
+
+    // String id
+    test('to test the property `id`', () async {
+      // TODO
+    });
+
+    // bool isFavorite
+    test('to test the property `isFavorite`', () async {
+      // TODO
+    });
+
+    // String libraryId
+    test('to test the property `libraryId`', () async {
+      // TODO
+    });
+
+    // String livePhotoVideoId
+    test('to test the property `livePhotoVideoId`', () async {
+      // TODO
+    });
+
+    // DateTime localDateTime
+    test('to test the property `localDateTime`', () async {
+      // TODO
+    });
+
+    // String originalFileName
+    test('to test the property `originalFileName`', () async {
+      // TODO
+    });
+
+    // String ownerId
+    test('to test the property `ownerId`', () async {
+      // TODO
+    });
+
+    // String stackId
+    test('to test the property `stackId`', () async {
+      // TODO
+    });
+
+    // String thumbhash
+    test('to test the property `thumbhash`', () async {
+      // TODO
+    });
+
+    // AssetTypeEnum type
+    test('to test the property `type`', () async {
+      // TODO
+    });
+
+    // AssetVisibility visibility
+    test('to test the property `visibility`', () async {
+      // TODO
+    });
+
+
+  });
+
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "436805825568",
+    "project_id": "picstouch",
+    "storage_bucket": "picstouch.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:436805825568:android:b795ba04b387c78d9af845",
+        "android_client_info": {
+          "package_name": "com.picstouch.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_lRhaQ8aXPkoZMfHvShkhqvTmN3wEhjU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

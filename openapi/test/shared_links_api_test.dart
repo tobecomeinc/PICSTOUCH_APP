@@ -1,0 +1,71 @@
+//
+// AUTO-GENERATED FILE, DO NOT MODIFY!
+//
+// @dart=2.18
+
+// ignore_for_file: unused_element, unused_import
+// ignore_for_file: always_put_required_named_parameters_first
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: lines_longer_than_80_chars
+
+import 'package:openapi/api.dart';
+import 'package:test/test.dart';
+
+
+/// tests for SharedLinksApi
+void main() {
+  // final instance = SharedLinksApi();
+
+  group('tests for SharedLinksApi', () {
+    //Future<List<AssetIdsResponseDto>> addSharedLinkAssets(String id, AssetIdsDto assetIdsDto, { String key, String slug }) async
+    test('test addSharedLinkAssets', () async {
+      // TODO
+    });
+
+    // This endpoint requires the `sharedLink.create` permission.
+    //
+    //Future<SharedLinkResponseDto> createSharedLink(SharedLinkCreateDto sharedLinkCreateDto) async
+    test('test createSharedLink', () async {
+      // TODO
+    });
+
+    // This endpoint requires the `sharedLink.read` permission.
+    //
+    //Future<List<SharedLinkResponseDto>> getAllSharedLinks({ String albumId }) async
+    test('test getAllSharedLinks', () async {
+      // TODO
+    });
+
+    //Future<SharedLinkResponseDto> getMySharedLink({ String password, String token, String key, String slug }) async
+    test('test getMySharedLink', () async {
+      // TODO
+    });
+
+    // This endpoint requires the `sharedLink.read` permission.
+    //
+    //Future<SharedLinkResponseDto> getSharedLinkById(String id) async
+    test('test getSharedLinkById', () async {
+      // TODO
+    });
+
+    // This endpoint requires the `sharedLink.delete` permission.
+    //
+    //Future removeSharedLink(String id) async
+    test('test removeSharedLink', () async {
+      // TODO
+    });
+
+    //Future<List<AssetIdsResponseDto>> removeSharedLinkAssets(String id, AssetIdsDto assetIdsDto, { String key, String slug }) async
+    test('test removeSharedLinkAssets', () async {
+      // TODO
+    });
+
+    // This endpoint requires the `sharedLink.update` permission.
+    //
+    //Future<SharedLinkResponseDto> updateSharedLink(String id, SharedLinkEditDto sharedLinkEditDto) async
+    test('test updateSharedLink', () async {
+      // TODO
+    });
+
+  });
+}
